@@ -23,15 +23,27 @@ View, zoom, pan, and browse local images directly inside **WezTerm** in true, un
 ### Requirements
 - **[WezTerm](https://wezfurlong.org/wezterm/)** (for native `OSC 1337` HD rendering)
 
-### Option 1: Download Prebuilt Binary (No Rust Required)
-Download the latest archive for **Windows**, **macOS**, or **Linux** from the [**Releases**](https://github.com/marandi290/tuimage/releases) page, extract `tuimage` (or `tuimage.exe`), and place it somewhere in your `PATH`.
+### Option 1: Scoop (Windows)
+```powershell
+scoop bucket add marandi290 https://github.com/marandi290/scoop-bucket
+scoop install tuimage
+```
 
-### Option 2: Install via Cargo
+### Option 2: Homebrew (macOS & Linux)
+```bash
+brew tap marandi290/tap
+brew install tuimage
+```
+
+### Option 3: Download Prebuilt Binary (No Rust Required)
+Download the latest archive for **Windows** or **Linux** from the [**Releases**](https://github.com/marandi290/tuimage/releases) page, extract `tuimage` (or `tuimage.exe`), and place it somewhere in your `PATH`.
+
+### Option 4: Install via Cargo
 ```powershell
 cargo install --git https://github.com/marandi290/tuimage
 ```
 
-### Option 3: Build from Local Source
+### Option 5: Build from Local Source
 ```powershell
 git clone https://github.com/marandi290/tuimage.git
 cd tuimage
