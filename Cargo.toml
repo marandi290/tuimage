@@ -1,0 +1,15 @@
+[package]
+name = "tuimage"
+version = "0.1.0"
+edition = "2021"
+description = "Offline HD TUI Image Viewer & Gallery for WezTerm"
+license = "MIT"
+repository = "https://github.com/marandi290/tuimage"
+keywords = ["tui", "image-viewer", "wezterm", "terminal", "cli"]
+categories = ["command-line-utilities", "multimedia::images"]
+
+[dependencies]
+base64 = "0.22"
+clap = { version = "4", features = ["derive"] }
+crossterm = "0.28"
+image = "0.25"
